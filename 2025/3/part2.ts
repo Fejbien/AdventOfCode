@@ -1,8 +1,8 @@
-import { createReadStream } from "node:fs";
-import { createInterface } from "node:readline";
+import { createReadStream } from 'node:fs';
+import { createInterface } from 'node:readline';
 
 const rl = createInterface({
-    input: createReadStream("input.txt", { encoding: "utf8" }),
+    input: createReadStream('input.txt', { encoding: 'utf8' }),
     crlfDelay: Infinity,
 });
 

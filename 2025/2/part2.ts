@@ -1,4 +1,4 @@
-const text = await Bun.file("input.txt").text();
+const text = await Bun.file('input.txt').text();
 
 let sum: number = 0;
 
@@ -14,8 +14,8 @@ function isSequence(num: number): boolean {
     return false;
 }
 
-for (const raw of text.trim().split(",")) {
-    const [left, right] = raw.split("-").map(Number);
+for (const raw of text.trim().split(',')) {
+    const [left, right] = raw.split('-').map(Number);
     for (let i = left; i <= right; i++) {
         if (isSequence(i)) sum += i;
     }
